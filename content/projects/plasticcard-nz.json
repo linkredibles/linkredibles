@@ -1,0 +1,18 @@
+{
+  "slug": "plasticcard-nz",
+  "name": "PlasticCard.nz",
+  "description": "Plastic card printing for New Zealand businesses: custom business, loyalty, gift and membership cards, plus RFID and NFC cards. Free online card designer at designer.plasticcard.nz.",
+  "why": "The linked repository is a small MIT-licensed userscript by Allan Hall that checks whether an image has enough pixels to print on a standard CR80 plastic card at 300 dpi, with and without bleed. It runs locally and does not upload the image.",
+  "website": "https://plasticcard.nz/",
+  "github": "https://github.com/plasticcard-nz/cr80-artwork-size-check",
+  "categories": [
+    "developer-tools"
+  ],
+  "tags": [
+    "cr80",
+    "plastic-cards",
+    "printing",
+    "userscript"
+  ],
+  "featured": false
+}
