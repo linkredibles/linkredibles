@@ -1,79 +1,79 @@
 {
   "actual-budget": {
-    "stars": 30616,
-    "forks": 3423,
+    "stars": 30645,
+    "forks": 3436,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T23:14:07Z",
+    "updatedAt": "2026-12-04T03:59:55Z",
     "license": "MIT License"
   },
   "addy-osmani-agent-skills": {
-    "stars": 122151,
-    "forks": 12709,
+    "stars": 122478,
+    "forks": 12745,
     "language": "JavaScript",
-    "updatedAt": "2026-12-03T01:47:57Z",
+    "updatedAt": "2026-12-04T04:00:35Z",
     "license": "MIT License"
   },
   "agent-browser": {
-    "stars": 55182,
-    "forks": 3846,
+    "stars": 55366,
+    "forks": 3862,
     "language": "Rust",
-    "updatedAt": "2026-12-03T01:49:42Z",
+    "updatedAt": "2026-12-04T03:47:20Z",
     "license": "Apache License 2.0"
   },
   "agent-reach": {
-    "stars": 116729,
-    "forks": 10536,
+    "stars": 116998,
+    "forks": 10561,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:42:19Z",
+    "updatedAt": "2026-12-04T03:57:27Z",
     "license": "MIT License"
   },
   "agentscope": {
-    "stars": 37074,
-    "forks": 3973,
+    "stars": 37150,
+    "forks": 3979,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:08:21Z",
+    "updatedAt": "2026-12-04T03:55:43Z",
     "license": "Apache License 2.0"
   },
   "agno": {
-    "stars": 43363,
-    "forks": 6379,
+    "stars": 43387,
+    "forks": 6383,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:52:44Z",
+    "updatedAt": "2026-12-04T02:56:32Z",
     "license": "Apache License 2.0"
   },
   "aider": {
-    "stars": 50339,
-    "forks": 5155,
+    "stars": 50357,
+    "forks": 5158,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:17:42Z",
+    "updatedAt": "2026-12-04T02:59:36Z",
     "license": "Apache License 2.0"
   },
   "anthropic-skills": {
-    "stars": 203670,
-    "forks": 23846,
+    "stars": 204103,
+    "forks": 23893,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:44:55Z",
+    "updatedAt": "2026-12-04T03:59:17Z",
     "license": null
   },
   "appflowy": {
-    "stars": 79895,
-    "forks": 6422,
+    "stars": 79933,
+    "forks": 6427,
     "language": "Dart",
-    "updatedAt": "2026-12-03T01:46:26Z",
+    "updatedAt": "2026-12-04T03:34:14Z",
     "license": "GNU Affero General Public License v3.0"
   },
   "appwrite": {
-    "stars": 58781,
-    "forks": 5922,
+    "stars": 58821,
+    "forks": 5924,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:30:04Z",
+    "updatedAt": "2026-12-04T03:00:12Z",
     "license": "BSD 3-Clause \"New\" or \"Revised\" License"
   },
   "awesome-claude-skills": {
-    "stars": 80876,
-    "forks": 10013,
+    "stars": 80951,
+    "forks": 10040,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:47:13Z",
+    "updatedAt": "2026-12-04T03:44:42Z",
     "license": null
   },
   "awwesome": {
@@ -91,24 +91,24 @@
     "license": "MIT License"
   },
   "cline": {
-    "stars": 72039,
-    "forks": 8012,
+    "stars": 72055,
+    "forks": 8021,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T00:39:40Z",
+    "updatedAt": "2026-12-04T03:45:51Z",
     "license": "Apache License 2.0"
   },
   "cloudflare-skills": {
-    "stars": 3584,
-    "forks": 380,
+    "stars": 3593,
+    "forks": 385,
     "language": "Shell",
-    "updatedAt": "2026-12-02T22:17:57Z",
+    "updatedAt": "2026-12-03T23:14:22Z",
     "license": "Apache License 2.0"
   },
   "continue": {
-    "stars": 36608,
-    "forks": 5604,
+    "stars": 36619,
+    "forks": 5610,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:13:25Z",
+    "updatedAt": "2026-12-04T01:04:58Z",
     "license": "Apache License 2.0"
   },
   "convex-agent-plugins": {
@@ -119,178 +119,178 @@
     "license": "MIT License"
   },
   "crewai": {
-    "stars": 61450,
-    "forks": 9371,
+    "stars": 61488,
+    "forks": 9373,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:14:48Z",
+    "updatedAt": "2026-12-04T03:49:48Z",
     "license": "MIT License"
   },
   "dspy": {
-    "stars": 39350,
-    "forks": 3581,
+    "stars": 39365,
+    "forks": 3584,
     "language": "Python",
-    "updatedAt": "2026-12-02T19:31:08Z",
+    "updatedAt": "2026-12-04T03:40:10Z",
     "license": "MIT License"
   },
   "dub": {
-    "stars": 25253,
-    "forks": 3420,
+    "stars": 25254,
+    "forks": 3421,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T22:44:18Z",
+    "updatedAt": "2026-12-04T01:36:19Z",
     "license": "Other"
   },
   "excalidraw": {
-    "stars": 136776,
-    "forks": 16451,
+    "stars": 136872,
+    "forks": 16471,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:19:20Z",
+    "updatedAt": "2026-12-04T03:53:29Z",
     "license": "MIT License"
   },
   "expo-skills": {
-    "stars": 4283,
-    "forks": 286,
+    "stars": 4290,
+    "forks": 287,
     "language": "Python",
-    "updatedAt": "2026-12-02T18:03:46Z",
+    "updatedAt": "2026-12-03T22:31:37Z",
     "license": "MIT License"
   },
   "google-adk": {
-    "stars": 22496,
-    "forks": 4490,
+    "stars": 22523,
+    "forks": 4496,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:31:08Z",
+    "updatedAt": "2026-12-04T03:10:06Z",
     "license": "Apache License 2.0"
   },
   "google-stitch-skills": {
-    "stars": 15742,
-    "forks": 1856,
+    "stars": 16203,
+    "forks": 1848,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:50:21Z",
+    "updatedAt": "2026-12-04T03:59:30Z",
     "license": "Apache License 2.0"
   },
   "goose": {
-    "stars": 57258,
-    "forks": 6721,
+    "stars": 57284,
+    "forks": 6724,
     "language": "Rust",
-    "updatedAt": "2026-12-03T01:43:18Z",
+    "updatedAt": "2026-12-04T03:59:28Z",
     "license": "Apache License 2.0"
   },
   "haystack": {
-    "stars": 27155,
-    "forks": 3539,
+    "stars": 27166,
+    "forks": 3540,
     "language": "Python",
-    "updatedAt": "2026-12-02T22:51:10Z",
+    "updatedAt": "2026-12-04T02:32:59Z",
     "license": "Apache License 2.0"
   },
   "hoppscotch": {
-    "stars": 81037,
-    "forks": 6279,
+    "stars": 81036,
+    "forks": 6281,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:36:02Z",
+    "updatedAt": "2026-12-03T23:27:37Z",
     "license": "MIT License"
   },
   "immich": {
-    "stars": 120739,
-    "forks": 7750,
+    "stars": 120822,
+    "forks": 7762,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:01:09Z",
+    "updatedAt": "2026-12-04T04:01:31Z",
     "license": "GNU Affero General Public License v3.0"
   },
   "jeffallan-claude-skills": {
-    "stars": 12592,
-    "forks": 1235,
+    "stars": 12602,
+    "forks": 1240,
     "language": "Python",
-    "updatedAt": "2026-12-02T23:52:11Z",
+    "updatedAt": "2026-12-04T03:45:24Z",
     "license": "MIT License"
   },
   "kotlin-agent-skills": {
-    "stars": 1153,
+    "stars": 1157,
     "forks": 46,
     "language": "Shell",
-    "updatedAt": "2026-12-02T06:38:04Z",
+    "updatedAt": "2026-12-04T03:07:09Z",
     "license": "Apache License 2.0"
   },
   "langflow": {
-    "stars": 157071,
-    "forks": 10483,
+    "stars": 157092,
+    "forks": 10491,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:19:22Z",
+    "updatedAt": "2026-12-04T03:09:26Z",
     "license": "MIT License"
   },
   "langgraph": {
-    "stars": 45731,
-    "forks": 7922,
+    "stars": 45796,
+    "forks": 7936,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:54:55Z",
+    "updatedAt": "2026-12-04T02:46:36Z",
     "license": "MIT License"
   },
   "letta": {
-    "stars": 25627,
-    "forks": 2702,
+    "stars": 25642,
+    "forks": 2703,
     "language": null,
-    "updatedAt": "2026-12-03T01:38:07Z",
+    "updatedAt": "2026-12-04T03:31:45Z",
     "license": "Apache License 2.0"
   },
   "llamaindex": {
-    "stars": 53113,
-    "forks": 8706,
+    "stars": 53131,
+    "forks": 8715,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:45:40Z",
+    "updatedAt": "2026-12-04T03:28:19Z",
     "license": "MIT License"
   },
   "mastra": {
-    "stars": 29976,
-    "forks": 3171,
+    "stars": 30002,
+    "forks": 3176,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:48:48Z",
+    "updatedAt": "2026-12-04T01:38:01Z",
     "license": "Other"
   },
   "matt-pocock-skills": {
-    "stars": 337937,
-    "forks": 28490,
+    "stars": 338686,
+    "forks": 28573,
     "language": "Shell",
-    "updatedAt": "2026-12-03T01:51:00Z",
+    "updatedAt": "2026-12-04T03:59:51Z",
     "license": "MIT License"
   },
   "microsoft-agent-framework": {
-    "stars": 120,
-    "forks": 870,
+    "stars": 147,
+    "forks": 879,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:56:10Z",
+    "updatedAt": "2026-12-04T03:54:23Z",
     "license": "MIT License"
   },
   "obsidian-skills": {
-    "stars": 55871,
-    "forks": 3952,
+    "stars": 56135,
+    "forks": 3965,
     "language": "Shell",
-    "updatedAt": "2026-12-03T01:40:41Z",
+    "updatedAt": "2026-12-04T04:00:13Z",
     "license": "MIT License"
   },
   "open-interpreter": {
-    "stars": 69018,
-    "forks": 5957,
+    "stars": 69021,
+    "forks": 5956,
     "language": "Rust",
-    "updatedAt": "2026-12-03T01:41:33Z",
+    "updatedAt": "2026-12-04T00:24:42Z",
     "license": "Apache License 2.0"
   },
   "open-webui": {
-    "stars": 160088,
-    "forks": 23228,
+    "stars": 160181,
+    "forks": 23236,
     "language": "Svelte",
-    "updatedAt": "2026-12-03T01:42:59Z",
+    "updatedAt": "2026-12-04T03:43:09Z",
     "license": "Other"
   },
   "openai-agents-sdk-skills": {
-    "stars": 8528,
-    "forks": 1143,
+    "stars": 8551,
+    "forks": 1147,
     "language": "JavaScript",
-    "updatedAt": "2026-12-03T00:19:59Z",
+    "updatedAt": "2026-12-04T03:47:52Z",
     "license": null
   },
   "openhands": {
-    "stars": 94771,
-    "forks": 12718,
+    "stars": 94840,
+    "forks": 12730,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:42:46Z",
+    "updatedAt": "2026-12-04T03:32:20Z",
     "license": "MIT License"
   },
   "openskills": {
@@ -301,122 +301,122 @@
     "license": "Other"
   },
   "penpot": {
-    "stars": 63088,
-    "forks": 4524,
+    "stars": 63127,
+    "forks": 4530,
     "language": "Clojure",
-    "updatedAt": "2026-12-03T01:46:44Z",
+    "updatedAt": "2026-12-04T02:02:19Z",
     "license": "Mozilla Public License 2.0"
   },
   "plane": {
-    "stars": 63646,
-    "forks": 6600,
+    "stars": 63712,
+    "forks": 6615,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:48:34Z",
+    "updatedAt": "2026-12-04T03:15:51Z",
     "license": "GNU Affero General Public License v3.0"
   },
   "pocketbase": {
-    "stars": 61633,
-    "forks": 3768,
+    "stars": 61630,
+    "forks": 3771,
     "language": "Go",
-    "updatedAt": "2026-12-03T01:38:24Z",
+    "updatedAt": "2026-12-04T03:24:18Z",
     "license": "MIT License"
   },
   "pydantic-ai": {
-    "stars": 21511,
-    "forks": 3359,
+    "stars": 21534,
+    "forks": 3364,
     "language": "Python",
-    "updatedAt": "2026-12-02T19:12:31Z",
+    "updatedAt": "2026-12-04T03:49:35Z",
     "license": "MIT License"
   },
   "refly": {
-    "stars": 7569,
+    "stars": 7572,
     "forks": 731,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T10:13:15Z",
+    "updatedAt": "2026-12-03T13:01:01Z",
     "license": "Other"
   },
   "remotion-agent-skills": {
-    "stars": 8632,
-    "forks": 964,
+    "stars": 8713,
+    "forks": 974,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:30:51Z",
+    "updatedAt": "2026-12-04T03:46:55Z",
     "license": null
   },
   "scientific-agent-skills": {
-    "stars": 59345,
-    "forks": 5170,
+    "stars": 59481,
+    "forks": 5182,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:52:57Z",
+    "updatedAt": "2026-12-04T04:01:51Z",
     "license": "MIT License"
   },
   "smolagents": {
-    "stars": 30637,
-    "forks": 3277,
+    "stars": 30658,
+    "forks": 3281,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:51:39Z",
+    "updatedAt": "2026-12-04T03:45:57Z",
     "license": "Apache License 2.0"
   },
   "strands-agents": {
-    "stars": 9372,
-    "forks": 1601,
+    "stars": 9388,
+    "forks": 1611,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T23:49:11Z",
+    "updatedAt": "2026-12-04T03:00:23Z",
     "license": "Apache License 2.0"
   },
   "stripe-ai": {
-    "stars": 2108,
+    "stars": 2113,
     "forks": 397,
     "language": "JavaScript",
-    "updatedAt": "2026-12-03T00:17:43Z",
+    "updatedAt": "2026-12-04T01:58:41Z",
     "license": "MIT License"
   },
   "supabase-agent-skills": {
-    "stars": 3181,
-    "forks": 285,
+    "stars": 3187,
+    "forks": 286,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:26:03Z",
+    "updatedAt": "2026-12-04T01:45:32Z",
     "license": "MIT License"
   },
   "superpowers": {
-    "stars": 331480,
-    "forks": 29660,
+    "stars": 332354,
+    "forks": 29740,
     "language": "Shell",
-    "updatedAt": "2026-12-03T01:53:24Z",
+    "updatedAt": "2026-12-04T04:02:54Z",
     "license": "MIT License"
   },
   "swe-agent": {
-    "stars": 20912,
-    "forks": 2291,
+    "stars": 20918,
+    "forks": 2292,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:02:23Z",
+    "updatedAt": "2026-12-04T02:53:35Z",
     "license": "MIT License"
   },
   "umami": {
-    "stars": 40544,
-    "forks": 8733,
+    "stars": 40579,
+    "forks": 8741,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T00:02:40Z",
+    "updatedAt": "2026-12-04T02:33:58Z",
     "license": "MIT License"
   },
   "vercel-agent-skills": {
-    "stars": 35367,
-    "forks": 3089,
+    "stars": 35426,
+    "forks": 3094,
     "language": "JavaScript",
-    "updatedAt": "2026-12-03T01:42:49Z",
+    "updatedAt": "2026-12-04T03:44:31Z",
     "license": null
   },
   "agentic-awesome-skills": {
-    "stars": 50746,
-    "forks": 7366,
+    "stars": 50803,
+    "forks": 7372,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:23:10Z",
+    "updatedAt": "2026-12-04T04:00:25Z",
     "license": "MIT License"
   },
   "awesome-github-copilot": {
-    "stars": 41793,
-    "forks": 5488,
+    "stars": 41819,
+    "forks": 5493,
     "language": "JavaScript",
-    "updatedAt": "2026-12-03T01:46:49Z",
+    "updatedAt": "2026-12-04T02:30:58Z",
     "license": "MIT License"
   },
   "azmym-agent-skills": {
@@ -462,17 +462,17 @@
     "license": "MIT License"
   },
   "microsoft-agent-skills": {
-    "stars": 3304,
-    "forks": 383,
+    "stars": 3308,
+    "forks": 386,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T18:46:32Z",
+    "updatedAt": "2026-12-03T19:56:47Z",
     "license": "MIT License"
   },
   "moizibnyousaf-ai-agent-skills": {
-    "stars": 1163,
+    "stars": 1164,
     "forks": 139,
     "language": "JavaScript",
-    "updatedAt": "2026-12-01T05:35:06Z",
+    "updatedAt": "2026-12-04T02:16:11Z",
     "license": "MIT License"
   },
   "nikoxkx-agent-skills": {
@@ -490,10 +490,10 @@
     "license": "Apache License 2.0"
   },
   "openai-skills": {
-    "stars": 29284,
+    "stars": 29316,
     "forks": 2086,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:30:35Z",
+    "updatedAt": "2026-12-04T04:00:11Z",
     "license": null
   },
   "plexo": {
@@ -525,10 +525,10 @@
     "license": "MIT License"
   },
   "unifapi-agent-skills": {
-    "stars": 625,
-    "forks": 118,
+    "stars": 626,
+    "forks": 119,
     "language": "JavaScript",
-    "updatedAt": "2026-12-02T00:02:48Z",
+    "updatedAt": "2026-12-04T02:53:57Z",
     "license": "MIT License"
   },
   "whobat-ai-agent-skills": {
@@ -539,45 +539,45 @@
     "license": "MIT License"
   },
   "666ghj-mirofish": {
-    "stars": 87421,
-    "forks": 13242,
+    "stars": 87540,
+    "forks": 13256,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:43:20Z",
+    "updatedAt": "2026-12-04T03:49:57Z",
     "license": "GNU Affero General Public License v3.0"
   },
   "activepieces-activepieces": {
-    "stars": 25849,
-    "forks": 4573,
+    "stars": 25862,
+    "forks": 4576,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:06:17Z",
+    "updatedAt": "2026-12-04T03:59:51Z",
     "license": "Other"
   },
   "ag2ai-ag2": {
-    "stars": 5101,
-    "forks": 812,
+    "stars": 5106,
+    "forks": 814,
     "language": "Python",
-    "updatedAt": "2026-12-02T22:04:40Z",
+    "updatedAt": "2026-12-04T02:37:11Z",
     "license": "Apache License 2.0"
   },
   "agent-field-agentfield": {
-    "stars": 2684,
-    "forks": 464,
+    "stars": 2687,
+    "forks": 466,
     "language": "Go",
-    "updatedAt": "2026-12-02T22:47:23Z",
+    "updatedAt": "2026-12-04T03:51:20Z",
     "license": "Apache License 2.0"
   },
   "agentscope-ai-agentscope": {
-    "stars": 37074,
-    "forks": 3973,
+    "stars": 37150,
+    "forks": 3979,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:08:21Z",
+    "updatedAt": "2026-12-04T03:55:43Z",
     "license": "Apache License 2.0"
   },
   "agentscope-ai-qwenpaw": {
-    "stars": 38420,
-    "forks": 3331,
+    "stars": 38473,
+    "forks": 3337,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:19:17Z",
+    "updatedAt": "2026-12-04T04:00:49Z",
     "license": "Apache License 2.0"
   },
   "ahmadvh-octochains": {
@@ -588,171 +588,171 @@
     "license": "Other"
   },
   "aider-ai-aider": {
-    "stars": 50339,
-    "forks": 5155,
+    "stars": 50357,
+    "forks": 5158,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:17:42Z",
+    "updatedAt": "2026-12-04T02:59:36Z",
     "license": "Apache License 2.0"
   },
   "all-hands-ai-openhands-cli": {
     "stars": 275,
-    "forks": 125,
+    "forks": 124,
     "language": "Python",
     "updatedAt": "2026-11-30T12:43:23Z",
     "license": "MIT License"
   },
   "anthropics-claude-agent-sdk-python": {
-    "stars": 8694,
-    "forks": 1478,
+    "stars": 8704,
+    "forks": 1480,
     "language": "Python",
-    "updatedAt": "2026-12-02T22:35:41Z",
+    "updatedAt": "2026-12-04T01:40:16Z",
     "license": "MIT License"
   },
   "anthropics-claude-agent-sdk-typescript": {
     "stars": 1921,
-    "forks": 260,
+    "forks": 261,
     "language": "Shell",
-    "updatedAt": "2026-12-02T15:40:03Z",
+    "updatedAt": "2026-12-04T01:45:53Z",
     "license": null
   },
   "atomicbot-ai-atomic-agent": {
-    "stars": 3616,
+    "stars": 3621,
     "forks": 301,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T23:04:50Z",
+    "updatedAt": "2026-12-04T02:29:48Z",
     "license": "MIT License"
   },
   "automatisch-automatisch": {
-    "stars": 14039,
-    "forks": 1068,
+    "stars": 14040,
+    "forks": 1067,
     "language": "JavaScript",
-    "updatedAt": "2026-12-02T12:52:43Z",
+    "updatedAt": "2026-12-03T05:11:14Z",
     "license": "Other"
   },
   "browser-use-browser-use": {
-    "stars": 122608,
-    "forks": 13726,
+    "stars": 122716,
+    "forks": 13739,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:46:25Z",
+    "updatedAt": "2026-12-04T03:57:26Z",
     "license": "MIT License"
   },
   "browseros-ai-browseros": {
-    "stars": 14564,
-    "forks": 1588,
+    "stars": 14570,
+    "forks": 1590,
     "language": "Rust",
-    "updatedAt": "2026-12-03T01:02:35Z",
+    "updatedAt": "2026-12-04T03:57:18Z",
     "license": "GNU Affero General Public License v3.0"
   },
   "bytedance-deer-flow": {
-    "stars": 86076,
-    "forks": 12163,
+    "stars": 86111,
+    "forks": 12168,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:49:57Z",
+    "updatedAt": "2026-12-04T03:29:58Z",
     "license": "MIT License"
   },
   "camel-ai-camel": {
-    "stars": 18086,
+    "stars": 18087,
     "forks": 2162,
     "language": "Python",
-    "updatedAt": "2026-12-02T22:26:40Z",
+    "updatedAt": "2026-12-03T22:51:13Z",
     "license": "Apache License 2.0"
   },
   "chroma-core-chroma": {
-    "stars": 29823,
-    "forks": 2643,
+    "stars": 29829,
+    "forks": 2647,
     "language": "Rust",
-    "updatedAt": "2026-12-03T01:32:02Z",
+    "updatedAt": "2026-12-04T03:18:42Z",
     "license": "Apache License 2.0"
   },
   "clacky-ai-openclacky": {
     "stars": 1215,
-    "forks": 115,
+    "forks": 116,
     "language": "Ruby",
-    "updatedAt": "2026-12-02T09:36:12Z",
+    "updatedAt": "2026-12-03T23:08:32Z",
     "license": "MIT License"
   },
   "composiohq-composio": {
-    "stars": 31404,
-    "forks": 5008,
+    "stars": 31421,
+    "forks": 5015,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T00:28:02Z",
+    "updatedAt": "2026-12-04T02:49:11Z",
     "license": "MIT License"
   },
   "composiohq-trustclaw": {
-    "stars": 926,
+    "stars": 927,
     "forks": 208,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T17:53:31Z",
+    "updatedAt": "2026-12-03T15:28:09Z",
     "license": "MIT License"
   },
   "copilotkit-copilotkit": {
-    "stars": 39104,
-    "forks": 4879,
+    "stars": 39128,
+    "forks": 4883,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T00:34:10Z",
+    "updatedAt": "2026-12-04T02:45:11Z",
     "license": "MIT License"
   },
   "cosmicstack-labs-mercury-agent": {
-    "stars": 4095,
+    "stars": 4101,
     "forks": 427,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T23:40:09Z",
+    "updatedAt": "2026-12-03T20:28:08Z",
     "license": "MIT License"
   },
   "daytonaio-daytona": {
-    "stars": 71215,
-    "forks": 5636,
+    "stars": 71213,
+    "forks": 5635,
     "language": null,
-    "updatedAt": "2026-12-02T17:47:45Z",
+    "updatedAt": "2026-12-04T03:22:05Z",
     "license": null
   },
   "deepseek-ai-deepseek-harness": {
-    "stars": 290193,
-    "forks": 36364,
+    "stars": 290692,
+    "forks": 36452,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:50:58Z",
+    "updatedAt": "2026-12-04T03:58:04Z",
     "license": "MIT License"
   },
   "desplega-ai-agent-swarm": {
-    "stars": 1156,
+    "stars": 1160,
     "forks": 198,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T23:19:31Z",
+    "updatedAt": "2026-12-03T21:38:30Z",
     "license": "MIT License"
   },
   "dimensionalos-dimos": {
-    "stars": 4788,
-    "forks": 851,
+    "stars": 4797,
+    "forks": 852,
     "language": "Python",
-    "updatedAt": "2026-12-02T23:46:13Z",
+    "updatedAt": "2026-12-04T03:27:53Z",
     "license": "Apache License 2.0"
   },
   "e2b-dev-e2b": {
-    "stars": 15106,
-    "forks": 1195,
+    "stars": 15123,
+    "forks": 1196,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:17:46Z",
+    "updatedAt": "2026-12-04T03:52:59Z",
     "license": "Apache License 2.0"
   },
   "earendil-works-pi": {
-    "stars": 125312,
-    "forks": 16229,
+    "stars": 125511,
+    "forks": 16251,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:49:41Z",
+    "updatedAt": "2026-12-04T03:43:06Z",
     "license": "MIT License"
   },
   "facebookresearch-faiss": {
-    "stars": 42011,
-    "forks": 4695,
+    "stars": 42028,
+    "forks": 4697,
     "language": "C++",
-    "updatedAt": "2026-12-02T23:26:58Z",
+    "updatedAt": "2026-12-04T02:07:26Z",
     "license": "MIT License"
   },
   "foundationagents-metagpt": {
-    "stars": 71556,
+    "stars": 71570,
     "forks": 9144,
     "language": "Python",
-    "updatedAt": "2026-12-02T19:44:06Z",
+    "updatedAt": "2026-12-04T03:23:32Z",
     "license": "MIT License"
   },
   "gammalabtechnologies-harmonist": {
@@ -763,45 +763,45 @@
     "license": "MIT License"
   },
   "gcwing-openbitfun": {
-    "stars": 4688,
+    "stars": 4686,
     "forks": 328,
     "language": "Rust",
-    "updatedAt": "2026-12-02T21:33:54Z",
+    "updatedAt": "2026-12-03T18:54:06Z",
     "license": "MIT License"
   },
   "ggml-org-llama.cpp": {
-    "stars": 137057,
-    "forks": 26421,
+    "stars": 137190,
+    "forks": 26483,
     "language": "C++",
-    "updatedAt": "2026-12-03T01:41:31Z",
+    "updatedAt": "2026-12-04T03:51:18Z",
     "license": "MIT License"
   },
   "google-gemini-gemini-cli": {
-    "stars": 109532,
-    "forks": 15068,
+    "stars": 109573,
+    "forks": 15073,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:49:17Z",
+    "updatedAt": "2026-12-04T03:58:26Z",
     "license": "Apache License 2.0"
   },
   "hkuds-nanobot": {
-    "stars": 50509,
-    "forks": 8794,
+    "stars": 50536,
+    "forks": 8798,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:51:46Z",
+    "updatedAt": "2026-12-04T03:47:43Z",
     "license": "MIT License"
   },
   "infiniflow-infinity": {
-    "stars": 4785,
+    "stars": 4786,
     "forks": 462,
     "language": "C++",
-    "updatedAt": "2026-12-02T16:29:36Z",
+    "updatedAt": "2026-12-03T04:24:21Z",
     "license": "Apache License 2.0"
   },
   "janhq-jan": {
-    "stars": 46352,
-    "forks": 3312,
+    "stars": 46385,
+    "forks": 3318,
     "language": "Rust",
-    "updatedAt": "2026-12-03T00:01:21Z",
+    "updatedAt": "2026-12-04T03:39:01Z",
     "license": "Other"
   },
   "jgravelle-autogroq": {
@@ -812,24 +812,24 @@
     "license": null
   },
   "kestra-io-kestra": {
-    "stars": 30437,
-    "forks": 3571,
+    "stars": 30445,
+    "forks": 3575,
     "language": "Java",
-    "updatedAt": "2026-12-02T21:46:16Z",
+    "updatedAt": "2026-12-04T03:15:22Z",
     "license": "Apache License 2.0"
   },
   "lancedb-lancedb": {
-    "stars": 12027,
-    "forks": 1210,
+    "stars": 12039,
+    "forks": 1215,
     "language": "Rust",
-    "updatedAt": "2026-12-02T18:26:29Z",
+    "updatedAt": "2026-12-04T01:58:00Z",
     "license": "Apache License 2.0"
   },
   "langchain-ai-deepagents": {
-    "stars": 31765,
-    "forks": 4497,
+    "stars": 31785,
+    "forks": 4503,
     "language": "Python",
-    "updatedAt": "2026-12-02T23:28:21Z",
+    "updatedAt": "2026-12-04T03:27:26Z",
     "license": "MIT License"
   },
   "langchain-ai-deepagentsjs": {
@@ -840,185 +840,185 @@
     "license": "MIT License"
   },
   "langchain-ai-langchain": {
-    "stars": 150317,
-    "forks": 25223,
+    "stars": 150369,
+    "forks": 25229,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:57:30Z",
+    "updatedAt": "2026-12-04T03:57:13Z",
     "license": "MIT License"
   },
   "langchain-ai-open-swe": {
-    "stars": 11279,
+    "stars": 11281,
     "forks": 1332,
     "language": "Python",
-    "updatedAt": "2026-12-02T13:48:02Z",
+    "updatedAt": "2026-12-03T21:19:34Z",
     "license": "MIT License"
   },
   "letta-ai-letta-code": {
-    "stars": 3958,
+    "stars": 3964,
     "forks": 490,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:22:44Z",
+    "updatedAt": "2026-12-04T03:17:10Z",
     "license": "Apache License 2.0"
   },
   "lostruins-koboldcpp": {
-    "stars": 12441,
+    "stars": 12445,
     "forks": 833,
     "language": "C++",
-    "updatedAt": "2026-12-03T00:14:02Z",
+    "updatedAt": "2026-12-03T23:32:51Z",
     "license": "GNU Affero General Public License v3.0"
   },
   "lsdefine-genericagent": {
-    "stars": 14505,
+    "stars": 14512,
     "forks": 1682,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:42:21Z",
+    "updatedAt": "2026-12-04T03:20:09Z",
     "license": "MIT License"
   },
   "mcp-use-mcp-use": {
-    "stars": 11046,
-    "forks": 1567,
+    "stars": 11050,
+    "forks": 1569,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T23:56:13Z",
+    "updatedAt": "2026-12-03T20:00:58Z",
     "license": "MIT License"
   },
   "mem0ai-mem0": {
-    "stars": 69961,
-    "forks": 8340,
+    "stars": 70031,
+    "forks": 8348,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:19:44Z",
+    "updatedAt": "2026-12-04T04:01:57Z",
     "license": "Apache License 2.0"
   },
   "mervinpraison-praisonai": {
-    "stars": 9843,
-    "forks": 1630,
+    "stars": 9852,
+    "forks": 1637,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:44:25Z",
+    "updatedAt": "2026-12-03T19:46:36Z",
     "license": "MIT License"
   },
   "microsoft-autogen": {
-    "stars": 61966,
-    "forks": 9437,
+    "stars": 61972,
+    "forks": 9441,
     "language": "Python",
-    "updatedAt": "2026-12-02T19:39:19Z",
+    "updatedAt": "2026-12-04T02:37:07Z",
     "license": "Creative Commons Attribution 4.0 International"
   },
   "microsoft-mcp-for-beginners": {
-    "stars": 17793,
-    "forks": 5722,
+    "stars": 17798,
+    "forks": 5726,
     "language": "Jupyter Notebook",
-    "updatedAt": "2026-12-02T23:16:00Z",
+    "updatedAt": "2026-12-03T23:13:24Z",
     "license": "MIT License"
   },
   "microsoft-semantic-kernel": {
-    "stars": 28828,
-    "forks": 4906,
+    "stars": 28834,
+    "forks": 4907,
     "language": "C#",
-    "updatedAt": "2026-12-03T00:06:30Z",
+    "updatedAt": "2026-12-04T02:20:43Z",
     "license": "MIT License"
   },
   "milvus-io-milvus": {
-    "stars": 46791,
-    "forks": 4355,
+    "stars": 46805,
+    "forks": 4357,
     "language": "Go",
-    "updatedAt": "2026-12-02T19:20:50Z",
+    "updatedAt": "2026-12-04T03:03:32Z",
     "license": "Apache License 2.0"
   },
   "mintplex-labs-anything-llm": {
-    "stars": 68864,
-    "forks": 7802,
+    "stars": 68896,
+    "forks": 7810,
     "language": "JavaScript",
-    "updatedAt": "2026-12-03T01:25:11Z",
+    "updatedAt": "2026-12-04T03:43:05Z",
     "license": "MIT License"
   },
   "modelcontextprotocol-inspector": {
-    "stars": 11411,
-    "forks": 1600,
+    "stars": 11422,
+    "forks": 1598,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T00:48:27Z",
+    "updatedAt": "2026-12-04T01:56:34Z",
     "license": "Other"
   },
   "modelcontextprotocol-python-sdk": {
-    "stars": 25039,
-    "forks": 4197,
+    "stars": 25051,
+    "forks": 4199,
     "language": "Python",
-    "updatedAt": "2026-12-02T22:25:49Z",
+    "updatedAt": "2026-12-04T02:39:42Z",
     "license": "MIT License"
   },
   "modelcontextprotocol-servers": {
-    "stars": 92457,
-    "forks": 12019,
+    "stars": 92506,
+    "forks": 12026,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T00:27:22Z",
+    "updatedAt": "2026-12-04T03:51:21Z",
     "license": "Other"
   },
   "modelcontextprotocol-typescript-sdk": {
-    "stars": 13858,
-    "forks": 2460,
+    "stars": 13864,
+    "forks": 2462,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:34:17Z",
+    "updatedAt": "2026-12-04T03:42:46Z",
     "license": "Other"
   },
   "moonshotai-kimi-code": {
-    "stars": 8347,
-    "forks": 1425,
+    "stars": 8357,
+    "forks": 1426,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:47:29Z",
+    "updatedAt": "2026-12-04T03:14:25Z",
     "license": "MIT License"
   },
   "mozilla-ocho-llamafile": {
-    "stars": 26766,
-    "forks": 1684,
+    "stars": 26772,
+    "forks": 1685,
     "language": "C++",
-    "updatedAt": "2026-12-02T21:41:32Z",
+    "updatedAt": "2026-12-03T22:59:54Z",
     "license": "Other"
   },
   "mudler-localai": {
-    "stars": 50664,
-    "forks": 4669,
+    "stars": 50683,
+    "forks": 4671,
     "language": "Go",
-    "updatedAt": "2026-12-03T01:48:39Z",
+    "updatedAt": "2026-12-04T04:00:43Z",
     "license": "MIT License"
   },
   "n8n-io-n8n": {
-    "stars": 212897,
-    "forks": 61735,
+    "stars": 213052,
+    "forks": 61740,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:51:00Z",
+    "updatedAt": "2026-12-04T03:58:15Z",
     "license": "Other"
   },
   "node-red-node-red": {
-    "stars": 23916,
-    "forks": 3980,
+    "stars": 23922,
+    "forks": 3982,
     "language": "JavaScript",
-    "updatedAt": "2026-12-03T01:33:37Z",
+    "updatedAt": "2026-12-03T12:24:20Z",
     "license": "Apache License 2.0"
   },
   "nousresearch-hermes-agent": {
-    "stars": 267819,
-    "forks": 60995,
+    "stars": 268134,
+    "forks": 61079,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:51:29Z",
+    "updatedAt": "2026-12-04T04:02:15Z",
     "license": "MIT License"
   },
   "ollama-ollama": {
-    "stars": 188901,
-    "forks": 19343,
+    "stars": 189033,
+    "forks": 19378,
     "language": "Go",
-    "updatedAt": "2026-12-03T01:49:36Z",
+    "updatedAt": "2026-12-04T03:42:20Z",
     "license": "MIT License"
   },
   "omnigent-ai-omnigent": {
-    "stars": 11654,
-    "forks": 1970,
+    "stars": 11673,
+    "forks": 1974,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:14:26Z",
+    "updatedAt": "2026-12-04T03:24:45Z",
     "license": "Apache License 2.0"
   },
   "oobabooga-text-generation-webui": {
     "stars": 47757,
     "forks": 5983,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:37:04Z",
+    "updatedAt": "2026-12-03T16:57:27Z",
     "license": "GNU Affero General Public License v3.0"
   },
   "open-webui-pipelines": {
@@ -1029,150 +1029,150 @@
     "license": "MIT License"
   },
   "openai-openai-agents-python": {
-    "stars": 30991,
-    "forks": 5159,
+    "stars": 31026,
+    "forks": 5169,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:48:00Z",
+    "updatedAt": "2026-12-04T03:20:58Z",
     "license": "MIT License"
   },
   "openai-swarm": {
-    "stars": 22195,
-    "forks": 2359,
+    "stars": 22196,
+    "forks": 2360,
     "language": "Python",
-    "updatedAt": "2026-12-02T06:32:30Z",
+    "updatedAt": "2026-12-04T01:46:51Z",
     "license": "MIT License"
   },
   "openclaw-openclaw": {
-    "stars": 395586,
-    "forks": 83070,
+    "stars": 395633,
+    "forks": 83072,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:44:05Z",
+    "updatedAt": "2026-12-04T03:50:23Z",
     "license": "MIT License"
   },
   "openhands-openhands": {
-    "stars": 94771,
-    "forks": 12718,
+    "stars": 94840,
+    "forks": 12730,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:42:46Z",
+    "updatedAt": "2026-12-04T03:32:20Z",
     "license": "MIT License"
   },
   "openhands-software-agent-sdk": {
-    "stars": 1441,
-    "forks": 833,
+    "stars": 1442,
+    "forks": 836,
     "language": "Python",
-    "updatedAt": "2026-12-02T19:23:27Z",
+    "updatedAt": "2026-12-03T08:22:54Z",
     "license": "MIT License"
   },
   "orkas-ai-orkas": {
-    "stars": 7686,
-    "forks": 509,
+    "stars": 7692,
+    "forks": 510,
     "language": "JavaScript",
-    "updatedAt": "2026-12-03T00:37:03Z",
+    "updatedAt": "2026-12-03T17:29:06Z",
     "license": "MIT License"
   },
   "pgvector-pgvector": {
-    "stars": 23907,
-    "forks": 1420,
+    "stars": 23927,
+    "forks": 1419,
     "language": "C",
-    "updatedAt": "2026-12-02T19:31:22Z",
+    "updatedAt": "2026-12-04T03:18:53Z",
     "license": "Other"
   },
   "prefecthq-fastmcp": {
-    "stars": 28859,
-    "forks": 2680,
+    "stars": 28872,
+    "forks": 2684,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:52:38Z",
+    "updatedAt": "2026-12-04T02:03:09Z",
     "license": "Apache License 2.0"
   },
   "primeintellect-ai-prime-agent": {
-    "stars": 22997,
-    "forks": 2538,
+    "stars": 23011,
+    "forks": 2540,
     "language": "Rust",
-    "updatedAt": "2026-12-03T00:45:36Z",
+    "updatedAt": "2026-12-04T03:26:07Z",
     "license": "Other"
   },
   "pythagora-io-gpt-pilot": {
-    "stars": 33631,
+    "stars": 33630,
     "forks": 3441,
     "language": "Python",
-    "updatedAt": "2026-12-02T21:33:31Z",
+    "updatedAt": "2026-12-04T03:00:53Z",
     "license": "Other"
   },
   "qdrant-qdrant": {
-    "stars": 35860,
-    "forks": 2871,
+    "stars": 35880,
+    "forks": 2877,
     "language": "Rust",
-    "updatedAt": "2026-12-03T01:35:22Z",
+    "updatedAt": "2026-12-04T03:46:28Z",
     "license": "Apache License 2.0"
   },
   "qwenlm-qwen-code": {
-    "stars": 31099,
-    "forks": 3600,
+    "stars": 31104,
+    "forks": 3601,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:00:37Z",
+    "updatedAt": "2026-12-04T01:52:13Z",
     "license": "Apache License 2.0"
   },
   "rasbt-mini-coding-agent": {
-    "stars": 1247,
-    "forks": 243,
+    "stars": 1250,
+    "forks": 242,
     "language": "Python",
-    "updatedAt": "2026-12-02T15:29:29Z",
+    "updatedAt": "2026-12-04T01:57:01Z",
     "license": "Apache License 2.0"
   },
   "ruvnet-ruflo": {
-    "stars": 82789,
-    "forks": 9761,
+    "stars": 82833,
+    "forks": 9767,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:00:26Z",
+    "updatedAt": "2026-12-04T03:48:47Z",
     "license": "MIT License"
   },
   "significant-gravitas-autogpt": {
-    "stars": 188253,
-    "forks": 45808,
+    "stars": 188273,
+    "forks": 45809,
     "language": "Python",
-    "updatedAt": "2026-12-02T23:36:33Z",
+    "updatedAt": "2026-12-04T03:48:33Z",
     "license": "Other"
   },
   "sipeed-picoclaw": {
-    "stars": 30183,
-    "forks": 4398,
+    "stars": 30185,
+    "forks": 4395,
     "language": "Go",
-    "updatedAt": "2026-12-03T00:50:59Z",
+    "updatedAt": "2026-12-04T02:58:25Z",
     "license": "MIT License"
   },
   "sst-opencode": {
-    "stars": 230697,
-    "forks": 31504,
+    "stars": 230915,
+    "forks": 31544,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:53:08Z",
+    "updatedAt": "2026-12-04T04:02:35Z",
     "license": "MIT License"
   },
   "stablyai-orca": {
-    "stars": 151812,
-    "forks": 9754,
+    "stars": 154691,
+    "forks": 9930,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:52:46Z",
+    "updatedAt": "2026-12-04T04:02:41Z",
     "license": "MIT License"
   },
   "strands-agents-harness-sdk": {
-    "stars": 9372,
-    "forks": 1601,
+    "stars": 9388,
+    "forks": 1611,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T23:49:11Z",
+    "updatedAt": "2026-12-04T03:00:23Z",
     "license": "Apache License 2.0"
   },
   "supercorp-ai-supergateway": {
-    "stars": 3001,
+    "stars": 3005,
     "forks": 273,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T19:06:19Z",
+    "updatedAt": "2026-12-03T20:42:08Z",
     "license": "MIT License"
   },
   "swe-agent-swe-agent": {
-    "stars": 20912,
-    "forks": 2291,
+    "stars": 20918,
+    "forks": 2292,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:02:23Z",
+    "updatedAt": "2026-12-04T02:53:35Z",
     "license": "MIT License"
   },
   "swe-gym-swe-gym": {
@@ -1183,38 +1183,38 @@
     "license": "Apache License 2.0"
   },
   "tinyhumansai-openhuman": {
-    "stars": 43002,
-    "forks": 4238,
+    "stars": 43021,
+    "forks": 4241,
     "language": "Rust",
-    "updatedAt": "2026-12-03T01:26:09Z",
+    "updatedAt": "2026-12-04T04:02:04Z",
     "license": "GNU General Public License v3.0"
   },
   "topoteretes-cognee": {
-    "stars": 33812,
-    "forks": 3593,
+    "stars": 33830,
+    "forks": 3598,
     "language": "Python",
-    "updatedAt": "2026-12-02T23:56:40Z",
+    "updatedAt": "2026-12-04T03:54:31Z",
     "license": "Apache License 2.0"
   },
   "truefoundry-trueforge": {
-    "stars": 6675,
+    "stars": 6683,
     "forks": 582,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T00:52:23Z",
+    "updatedAt": "2026-12-04T03:31:33Z",
     "license": "MIT License"
   },
   "vespa-engine-vespa": {
     "stars": 7204,
-    "forks": 752,
+    "forks": 755,
     "language": "Java",
     "updatedAt": "2026-12-01T18:46:53Z",
     "license": "Apache License 2.0"
   },
   "vllm-project-vllm": {
-    "stars": 98065,
-    "forks": 25629,
+    "stars": 98153,
+    "forks": 25701,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:53:41Z",
+    "updatedAt": "2026-12-04T03:44:38Z",
     "license": "Apache License 2.0"
   },
   "wanxingai-lightagent": {
@@ -1225,52 +1225,52 @@
     "license": "Apache License 2.0"
   },
   "weaviate-weaviate": {
-    "stars": 16982,
-    "forks": 1443,
+    "stars": 16983,
+    "forks": 1445,
     "language": "Go",
-    "updatedAt": "2026-12-02T19:31:33Z",
+    "updatedAt": "2026-12-04T02:27:41Z",
     "license": "Other"
   },
   "windmill-labs-windmill": {
-    "stars": 18821,
-    "forks": 1181,
+    "stars": 18980,
+    "forks": 1183,
     "language": "Rust",
-    "updatedAt": "2026-12-02T23:17:07Z",
+    "updatedAt": "2026-12-04T03:15:19Z",
     "license": "Other"
   },
   "xai-org-grok-build": {
-    "stars": 28069,
-    "forks": 5287,
+    "stars": 28100,
+    "forks": 5290,
     "language": "Rust",
-    "updatedAt": "2026-12-03T01:49:27Z",
+    "updatedAt": "2026-12-04T03:46:08Z",
     "license": "Apache License 2.0"
   },
   "xiaomimimo-mimo-code": {
     "stars": 13805,
     "forks": 1479,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:47:22Z",
+    "updatedAt": "2026-12-03T20:36:22Z",
     "license": "MIT License"
   },
   "yc-software-qm": {
-    "stars": 16181,
-    "forks": 2015,
+    "stars": 16213,
+    "forks": 2017,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T22:38:09Z",
+    "updatedAt": "2026-12-04T04:00:25Z",
     "license": "MIT License"
   },
   "agent-router": {
     "stars": 2483,
-    "forks": 498,
+    "forks": 502,
     "language": "Go",
-    "updatedAt": "2026-12-02T23:53:12Z",
+    "updatedAt": "2026-12-03T22:40:16Z",
     "license": "Apache License 2.0"
   },
   "agentgateway": {
-    "stars": 6605,
-    "forks": 1153,
+    "stars": 6633,
+    "forks": 1156,
     "language": "Rust",
-    "updatedAt": "2026-12-03T01:33:04Z",
+    "updatedAt": "2026-12-04T03:56:49Z",
     "license": "Apache License 2.0"
   },
   "atlas": {
@@ -1281,73 +1281,73 @@
     "license": "Apache License 2.0"
   },
   "atomic-agents": {
-    "stars": 6352,
+    "stars": 6354,
     "forks": 586,
     "language": "Python",
-    "updatedAt": "2026-12-02T02:46:45Z",
+    "updatedAt": "2026-12-03T20:30:34Z",
     "license": "MIT License"
   },
   "axolotl": {
-    "stars": 12761,
+    "stars": 12769,
     "forks": 1489,
     "language": "Python",
-    "updatedAt": "2026-12-02T19:00:59Z",
+    "updatedAt": "2026-12-04T01:41:22Z",
     "license": "Apache License 2.0"
   },
   "bentoml": {
-    "stars": 8958,
-    "forks": 1077,
+    "stars": 8959,
+    "forks": 1076,
     "language": "Python",
-    "updatedAt": "2026-12-02T19:30:03Z",
+    "updatedAt": "2026-12-03T20:43:38Z",
     "license": "Apache License 2.0"
   },
   "bge-m3": {
-    "stars": 12384,
-    "forks": 960,
+    "stars": 12386,
+    "forks": 961,
     "language": "Python",
-    "updatedAt": "2026-12-02T21:34:57Z",
+    "updatedAt": "2026-12-03T09:26:27Z",
     "license": "MIT License"
   },
   "colbert": {
-    "stars": 3965,
+    "stars": 3966,
     "forks": 478,
     "language": "Python",
-    "updatedAt": "2026-12-02T13:50:06Z",
+    "updatedAt": "2026-12-03T12:23:03Z",
     "license": "MIT License"
   },
   "crawl4ai": {
-    "stars": 88409,
-    "forks": 9236,
+    "stars": 88461,
+    "forks": 9246,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:44:59Z",
+    "updatedAt": "2026-12-04T03:50:46Z",
     "license": "Apache License 2.0"
   },
   "danswer": {
-    "stars": 33634,
-    "forks": 4792,
+    "stars": 33648,
+    "forks": 4794,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:38:59Z",
+    "updatedAt": "2026-12-04T00:44:20Z",
     "license": "Other"
   },
   "deepeval": {
-    "stars": 19856,
-    "forks": 2313,
+    "stars": 19884,
+    "forks": 2322,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:01:53Z",
+    "updatedAt": "2026-12-04T02:54:47Z",
     "license": "Apache License 2.0"
   },
   "fastmcp": {
-    "stars": 28858,
-    "forks": 2680,
+    "stars": 28872,
+    "forks": 2684,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:36:08Z",
+    "updatedAt": "2026-12-04T02:03:09Z",
     "license": "Apache License 2.0"
   },
   "firecrawl": {
-    "stars": 215478,
-    "forks": 11486,
+    "stars": 216379,
+    "forks": 11541,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:50:16Z",
+    "updatedAt": "2026-12-04T04:01:22Z",
     "license": "GNU Affero General Public License v3.0"
   },
   "freeport": {
@@ -1358,24 +1358,24 @@
     "license": "MIT License"
   },
   "giskard": {
-    "stars": 5983,
-    "forks": 588,
+    "stars": 5988,
+    "forks": 589,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:28:56Z",
+    "updatedAt": "2026-12-04T01:52:09Z",
     "license": "Apache License 2.0"
   },
   "graphrag": {
-    "stars": 36811,
-    "forks": 3906,
+    "stars": 36823,
+    "forks": 3909,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:36:12Z",
+    "updatedAt": "2026-12-04T02:56:53Z",
     "license": "MIT License"
   },
   "grok-cli-superagent": {
-    "stars": 3527,
+    "stars": 3525,
     "forks": 428,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T18:19:09Z",
+    "updatedAt": "2026-12-04T02:37:41Z",
     "license": "MIT License"
   },
   "grok-cli": {
@@ -1393,17 +1393,17 @@
     "license": "MIT License"
   },
   "guardrails": {
-    "stars": 7659,
+    "stars": 7665,
     "forks": 753,
     "language": "Python",
-    "updatedAt": "2026-12-02T19:06:17Z",
+    "updatedAt": "2026-12-04T02:35:04Z",
     "license": "Apache License 2.0"
   },
   "helicone": {
-    "stars": 6301,
-    "forks": 716,
+    "stars": 6303,
+    "forks": 717,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T14:28:12Z",
+    "updatedAt": "2026-12-03T11:39:04Z",
     "license": "Apache License 2.0"
   },
   "inference-gateway": {
@@ -1422,23 +1422,23 @@
   },
   "instructor": {
     "stars": 14168,
-    "forks": 1435,
+    "forks": 1441,
     "language": "Python",
     "updatedAt": "2026-12-02T17:18:38Z",
     "license": "MIT License"
   },
   "kserve": {
-    "stars": 6291,
-    "forks": 1828,
+    "stars": 6293,
+    "forks": 1831,
     "language": "Go",
-    "updatedAt": "2026-12-02T23:00:42Z",
+    "updatedAt": "2026-12-03T20:45:34Z",
     "license": "Apache License 2.0"
   },
   "langfuse": {
-    "stars": 38130,
-    "forks": 4369,
+    "stars": 38192,
+    "forks": 4376,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:39:07Z",
+    "updatedAt": "2026-12-04T03:05:53Z",
     "license": "Other"
   },
   "langserve": {
@@ -1449,38 +1449,38 @@
     "license": "Other"
   },
   "lightrag": {
-    "stars": 40997,
-    "forks": 5852,
+    "stars": 41021,
+    "forks": 5858,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:48:50Z",
+    "updatedAt": "2026-12-04T03:12:28Z",
     "license": "MIT License"
   },
   "litellm": {
-    "stars": 64366,
-    "forks": 13753,
+    "stars": 64449,
+    "forks": 13801,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:15:51Z",
+    "updatedAt": "2026-12-04T03:33:52Z",
     "license": "Other"
   },
   "litgpt": {
-    "stars": 13771,
-    "forks": 1562,
+    "stars": 13773,
+    "forks": 1564,
     "language": "Python",
-    "updatedAt": "2026-12-02T19:01:06Z",
+    "updatedAt": "2026-12-03T13:56:54Z",
     "license": "Apache License 2.0"
   },
   "llama-cpp-python": {
-    "stars": 10708,
-    "forks": 1497,
+    "stars": 10711,
+    "forks": 1498,
     "language": "Python",
-    "updatedAt": "2026-12-02T18:31:04Z",
+    "updatedAt": "2026-12-04T03:09:07Z",
     "license": "MIT License"
   },
   "llm-d-router": {
-    "stars": 499,
-    "forks": 601,
+    "stars": 500,
+    "forks": 603,
     "language": "Go",
-    "updatedAt": "2026-12-02T18:39:21Z",
+    "updatedAt": "2026-12-03T09:20:12Z",
     "license": "Apache License 2.0"
   },
   "llm-gateway": {
@@ -1499,9 +1499,9 @@
   },
   "lmdeploy": {
     "stars": 8166,
-    "forks": 796,
+    "forks": 799,
     "language": "Python",
-    "updatedAt": "2026-12-02T18:32:07Z",
+    "updatedAt": "2026-12-03T08:52:49Z",
     "license": "Apache License 2.0"
   },
   "lunargate": {
@@ -1512,94 +1512,94 @@
     "license": "MIT License"
   },
   "mcp-agent": {
-    "stars": 8595,
-    "forks": 903,
+    "stars": 8599,
+    "forks": 904,
     "language": "Python",
-    "updatedAt": "2026-12-02T22:17:18Z",
+    "updatedAt": "2026-12-04T03:12:12Z",
     "license": "Apache License 2.0"
   },
   "mcp-proxy": {
-    "stars": 2852,
+    "stars": 2853,
     "forks": 291,
     "language": "Python",
-    "updatedAt": "2026-12-02T19:22:15Z",
+    "updatedAt": "2026-12-03T16:01:27Z",
     "license": "MIT License"
   },
   "microsoft-mcp-gateway": {
-    "stars": 930,
-    "forks": 98,
+    "stars": 932,
+    "forks": 97,
     "language": "C#",
-    "updatedAt": "2026-12-02T00:40:07Z",
+    "updatedAt": "2026-12-03T20:46:05Z",
     "license": "MIT License"
   },
   "mlflow": {
-    "stars": 29056,
-    "forks": 6692,
+    "stars": 29076,
+    "forks": 6698,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:46:07Z",
+    "updatedAt": "2026-12-04T03:12:29Z",
     "license": "Apache License 2.0"
   },
   "mlx-lm": {
-    "stars": 7818,
-    "forks": 1254,
+    "stars": 7831,
+    "forks": 1259,
     "language": "Python",
-    "updatedAt": "2026-12-02T20:25:49Z",
+    "updatedAt": "2026-12-04T02:55:20Z",
     "license": "MIT License"
   },
   "nano-graphrag": {
-    "stars": 4015,
+    "stars": 4016,
     "forks": 427,
     "language": "Python",
-    "updatedAt": "2026-12-01T18:51:51Z",
+    "updatedAt": "2026-12-03T17:09:55Z",
     "license": "MIT License"
   },
   "nemo-guardrails": {
-    "stars": 7628,
-    "forks": 926,
+    "stars": 7632,
+    "forks": 928,
     "language": "Python",
-    "updatedAt": "2026-12-02T21:37:48Z",
+    "updatedAt": "2026-12-03T22:51:19Z",
     "license": "Other"
   },
   "openllmetry": {
     "stars": 7564,
     "forks": 1209,
     "language": "Python",
-    "updatedAt": "2026-12-01T18:50:10Z",
+    "updatedAt": "2026-12-03T13:26:38Z",
     "license": "Apache License 2.0"
   },
   "opik": {
-    "stars": 23553,
-    "forks": 2002,
+    "stars": 23565,
+    "forks": 2003,
     "language": "Java",
-    "updatedAt": "2026-12-03T01:06:25Z",
+    "updatedAt": "2026-12-04T02:54:01Z",
     "license": "Apache License 2.0"
   },
   "outlines": {
-    "stars": 16032,
-    "forks": 924,
+    "stars": 16034,
+    "forks": 922,
     "language": "Python",
-    "updatedAt": "2026-12-02T19:28:33Z",
+    "updatedAt": "2026-12-04T02:18:19Z",
     "license": "Apache License 2.0"
   },
   "peft": {
-    "stars": 21941,
-    "forks": 2704,
+    "stars": 21947,
+    "forks": 2706,
     "language": "Python",
-    "updatedAt": "2026-12-02T20:00:25Z",
+    "updatedAt": "2026-12-04T00:30:57Z",
     "license": "Apache License 2.0"
   },
   "phoenix": {
-    "stars": 12524,
-    "forks": 1355,
+    "stars": 12534,
+    "forks": 1356,
     "language": "Python",
-    "updatedAt": "2026-12-02T21:58:53Z",
+    "updatedAt": "2026-12-04T01:49:06Z",
     "license": "Other"
   },
   "portkey-ai-gateway": {
-    "stars": 13474,
-    "forks": 1416,
+    "stars": 13481,
+    "forks": 1420,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T00:10:10Z",
+    "updatedAt": "2026-12-04T02:51:28Z",
     "license": "MIT License"
   },
   "portway": {
@@ -1610,31 +1610,31 @@
     "license": "Other"
   },
   "promptfoo": {
-    "stars": 27941,
-    "forks": 2906,
+    "stars": 27987,
+    "forks": 2921,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:49:01Z",
+    "updatedAt": "2026-12-04T03:42:40Z",
     "license": "MIT License"
   },
   "ragas": {
-    "stars": 16508,
-    "forks": 1887,
+    "stars": 16533,
+    "forks": 1891,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:29:59Z",
+    "updatedAt": "2026-12-04T03:46:43Z",
     "license": "Apache License 2.0"
   },
   "ragflow": {
-    "stars": 95070,
-    "forks": 11481,
+    "stars": 95137,
+    "forks": 11504,
     "language": "Go",
-    "updatedAt": "2026-12-03T01:47:48Z",
+    "updatedAt": "2026-12-04T03:30:43Z",
     "license": "Apache License 2.0"
   },
   "ray": {
-    "stars": 44434,
-    "forks": 8339,
+    "stars": 44446,
+    "forks": 8341,
     "language": "Python",
-    "updatedAt": "2026-12-02T19:29:26Z",
+    "updatedAt": "2026-12-03T23:45:27Z",
     "license": "Apache License 2.0"
   },
   "routerly": {
@@ -1652,66 +1652,66 @@
     "license": "Apache License 2.0"
   },
   "semantic-router": {
-    "stars": 6609,
-    "forks": 1176,
+    "stars": 6621,
+    "forks": 1182,
     "language": "Go",
-    "updatedAt": "2026-12-02T20:24:54Z",
+    "updatedAt": "2026-12-04T03:50:19Z",
     "license": "Apache License 2.0"
   },
   "sentence-transformers": {
     "stars": 19333,
-    "forks": 3059,
+    "forks": 3063,
     "language": "Python",
-    "updatedAt": "2026-12-02T23:26:55Z",
+    "updatedAt": "2026-12-03T18:05:05Z",
     "license": "Apache License 2.0"
   },
   "sglang": {
-    "stars": 39311,
-    "forks": 11081,
+    "stars": 39365,
+    "forks": 11115,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:18:11Z",
+    "updatedAt": "2026-12-04T03:47:05Z",
     "license": "Apache License 2.0"
   },
   "stagehand": {
-    "stars": 26231,
-    "forks": 1850,
+    "stars": 26245,
+    "forks": 1853,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T23:59:54Z",
+    "updatedAt": "2026-12-04T03:17:38Z",
     "license": "MIT License"
   },
   "tensorrt-llm": {
-    "stars": 15185,
-    "forks": 2988,
+    "stars": 15192,
+    "forks": 2994,
     "language": "Python",
-    "updatedAt": "2026-12-02T19:28:34Z",
+    "updatedAt": "2026-12-03T16:42:01Z",
     "license": "Other"
   },
   "tensorzero": {
-    "stars": 11702,
+    "stars": 11699,
     "forks": 968,
     "language": "Rust",
-    "updatedAt": "2026-12-02T20:54:37Z",
+    "updatedAt": "2026-12-03T19:07:03Z",
     "license": "Apache License 2.0"
   },
   "text-generation-inference": {
-    "stars": 10876,
+    "stars": 10877,
     "forks": 1293,
     "language": "Python",
-    "updatedAt": "2026-12-01T18:48:20Z",
+    "updatedAt": "2026-12-03T07:53:33Z",
     "license": "Apache License 2.0"
   },
   "triton-inference-server": {
-    "stars": 11176,
+    "stars": 11182,
     "forks": 1883,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:03:49Z",
+    "updatedAt": "2026-12-04T02:40:38Z",
     "license": "BSD 3-Clause \"New\" or \"Revised\" License"
   },
   "trl": {
-    "stars": 19892,
-    "forks": 3188,
+    "stars": 19900,
+    "forks": 3192,
     "language": "Python",
-    "updatedAt": "2026-12-02T21:57:49Z",
+    "updatedAt": "2026-12-04T03:25:53Z",
     "license": "Apache License 2.0"
   },
   "tuenel": {
@@ -1722,31 +1722,31 @@
     "license": "Apache License 2.0"
   },
   "unsloth": {
-    "stars": 80655,
-    "forks": 7558,
+    "stars": 80722,
+    "forks": 7560,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:25:46Z",
+    "updatedAt": "2026-12-04T03:49:32Z",
     "license": "Apache License 2.0"
   },
   "weave": {
     "stars": 1153,
-    "forks": 197,
+    "forks": 196,
     "language": "Python",
     "updatedAt": "2026-11-30T02:31:48Z",
     "license": "Apache License 2.0"
   },
   "xinference": {
-    "stars": 9696,
-    "forks": 911,
+    "stars": 9700,
+    "forks": 913,
     "language": "Python",
-    "updatedAt": "2026-12-02T20:10:45Z",
+    "updatedAt": "2026-12-03T21:14:21Z",
     "license": "Apache License 2.0"
   },
   "zep": {
-    "stars": 5034,
+    "stars": 5035,
     "forks": 660,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:36:37Z",
+    "updatedAt": "2026-12-04T03:31:35Z",
     "license": "Apache License 2.0"
   },
   "5dive": {
@@ -1764,45 +1764,45 @@
     "license": "Apache License 2.0"
   },
   "aeon": {
-    "stars": 801,
-    "forks": 323,
+    "stars": 802,
+    "forks": 324,
     "language": "JavaScript",
-    "updatedAt": "2026-12-01T13:24:55Z",
+    "updatedAt": "2026-12-03T03:05:25Z",
     "license": "MIT License"
   },
   "affine": {
-    "stars": 81771,
-    "forks": 6133,
+    "stars": 82203,
+    "forks": 6171,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:50:02Z",
+    "updatedAt": "2026-12-04T03:57:20Z",
     "license": "Other"
   },
   "agent-sdk-go": {
-    "stars": 69,
+    "stars": 70,
     "forks": 9,
     "language": "Go",
-    "updatedAt": "2026-12-01T16:35:17Z",
+    "updatedAt": "2026-12-03T02:06:53Z",
     "license": "Apache License 2.0"
   },
   "agent-teams-ai": {
-    "stars": 2602,
-    "forks": 417,
+    "stars": 2609,
+    "forks": 418,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T00:58:03Z",
+    "updatedAt": "2026-12-04T02:47:04Z",
     "license": "GNU Affero General Public License v3.0"
   },
   "agentdock": {
-    "stars": 1782,
+    "stars": 1784,
     "forks": 131,
     "language": "MDX",
-    "updatedAt": "2026-12-02T21:56:34Z",
+    "updatedAt": "2026-12-03T11:28:49Z",
     "license": "MIT License"
   },
   "agentlas-os": {
-    "stars": 1409,
+    "stars": 1410,
     "forks": 107,
     "language": "Python",
-    "updatedAt": "2026-12-02T17:41:08Z",
+    "updatedAt": "2026-12-03T15:01:52Z",
     "license": "Apache License 2.0"
   },
   "agentset": {
@@ -1820,17 +1820,17 @@
     "license": "Other"
   },
   "ailoy": {
-    "stars": 239,
-    "forks": 19,
+    "stars": 242,
+    "forks": 21,
     "language": "Rust",
-    "updatedAt": "2026-12-02T17:18:48Z",
+    "updatedAt": "2026-12-03T17:29:04Z",
     "license": "Apache License 2.0"
   },
   "appsmith": {
-    "stars": 41342,
-    "forks": 4870,
+    "stars": 41343,
+    "forks": 4869,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T19:28:53Z",
+    "updatedAt": "2026-12-04T01:28:25Z",
     "license": "Apache License 2.0"
   },
   "blockagi": {
@@ -1841,59 +1841,59 @@
     "license": "Apache License 2.0"
   },
   "botpress": {
-    "stars": 15016,
+    "stars": 15019,
     "forks": 2293,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T22:59:42Z",
+    "updatedAt": "2026-12-03T23:28:13Z",
     "license": "MIT License"
   },
   "busabase": {
-    "stars": 939,
+    "stars": 940,
     "forks": 110,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T23:47:01Z",
+    "updatedAt": "2026-12-03T11:14:42Z",
     "license": "MIT License"
   },
   "cal-com": {
-    "stars": 50557,
+    "stars": 50577,
     "forks": 15823,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T00:31:47Z",
+    "updatedAt": "2026-12-04T02:59:19Z",
     "license": "MIT License"
   },
   "cal-diy": {
-    "stars": 50557,
+    "stars": 50577,
     "forks": 15823,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T00:31:47Z",
+    "updatedAt": "2026-12-04T02:59:19Z",
     "license": "MIT License"
   },
   "caprover": {
-    "stars": 15207,
+    "stars": 15206,
     "forks": 1019,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T18:28:06Z",
+    "updatedAt": "2026-12-03T09:55:04Z",
     "license": "Other"
   },
   "cate": {
-    "stars": 2264,
-    "forks": 148,
+    "stars": 2267,
+    "forks": 147,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T10:46:06Z",
+    "updatedAt": "2026-12-03T23:51:36Z",
     "license": "MIT License"
   },
   "caura": {
-    "stars": 578,
+    "stars": 577,
     "forks": 117,
     "language": "Python",
-    "updatedAt": "2026-12-02T09:30:30Z",
+    "updatedAt": "2026-12-03T11:38:33Z",
     "license": "Apache License 2.0"
   },
   "claude-engineer": {
-    "stars": 11237,
+    "stars": 11238,
     "forks": 1160,
     "language": "Python",
-    "updatedAt": "2026-12-02T08:03:37Z",
+    "updatedAt": "2026-12-03T22:52:08Z",
     "license": null
   },
   "codealmanac": {
@@ -1911,10 +1911,10 @@
     "license": "MIT License"
   },
   "coolify": {
-    "stars": 67530,
-    "forks": 6182,
+    "stars": 67644,
+    "forks": 6203,
     "language": "PHP",
-    "updatedAt": "2026-12-03T01:46:55Z",
+    "updatedAt": "2026-12-04T03:46:50Z",
     "license": "Apache License 2.0"
   },
   "cordum": {
@@ -1939,31 +1939,31 @@
     "license": "Apache License 2.0"
   },
   "db-gpt": {
-    "stars": 20355,
-    "forks": 3037,
+    "stars": 20366,
+    "forks": 3036,
     "language": "Python",
-    "updatedAt": "2026-12-02T18:31:13Z",
+    "updatedAt": "2026-12-04T03:15:58Z",
     "license": "MIT License"
   },
   "directus": {
-    "stars": 38818,
-    "forks": 4989,
+    "stars": 38833,
+    "forks": 4988,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:50:24Z",
+    "updatedAt": "2026-12-04T03:32:02Z",
     "license": "Other"
   },
   "documenso": {
-    "stars": 15985,
-    "forks": 3562,
+    "stars": 15995,
+    "forks": 3565,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T22:09:49Z",
+    "updatedAt": "2026-12-03T23:24:00Z",
     "license": "GNU Affero General Public License v3.0"
   },
   "dokku": {
-    "stars": 32250,
+    "stars": 32251,
     "forks": 2098,
     "language": "Go",
-    "updatedAt": "2026-12-02T18:21:35Z",
+    "updatedAt": "2026-12-03T09:54:22Z",
     "license": "MIT License"
   },
   "dorothy": {
@@ -1974,10 +1974,10 @@
     "license": "MIT License"
   },
   "drawdb": {
-    "stars": 40473,
-    "forks": 3389,
+    "stars": 40474,
+    "forks": 3391,
     "language": "JavaScript",
-    "updatedAt": "2026-12-02T21:27:45Z",
+    "updatedAt": "2026-12-04T01:05:03Z",
     "license": "GNU Affero General Public License v3.0"
   },
   "dust": {
@@ -1988,10 +1988,10 @@
     "license": "MIT License"
   },
   "evoagentx": {
-    "stars": 3450,
+    "stars": 3451,
     "forks": 330,
     "language": "Python",
-    "updatedAt": "2026-12-02T03:58:08Z",
+    "updatedAt": "2026-12-03T10:13:46Z",
     "license": "Other"
   },
   "fim-one": {
@@ -2002,31 +2002,31 @@
     "license": "Other"
   },
   "firefly-iii": {
-    "stars": 25393,
-    "forks": 2424,
+    "stars": 25402,
+    "forks": 2428,
     "language": "PHP",
-    "updatedAt": "2026-12-02T21:16:36Z",
+    "updatedAt": "2026-12-04T04:00:40Z",
     "license": "GNU Affero General Public License v3.0"
   },
   "flagsmith": {
-    "stars": 10611,
+    "stars": 10613,
     "forks": 711,
     "language": "Python",
-    "updatedAt": "2026-12-02T21:59:53Z",
+    "updatedAt": "2026-12-03T19:51:08Z",
     "license": "BSD 3-Clause \"New\" or \"Revised\" License"
   },
   "formbricks": {
-    "stars": 13332,
-    "forks": 2642,
+    "stars": 13335,
+    "forks": 2645,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T16:36:25Z",
+    "updatedAt": "2026-12-03T22:24:04Z",
     "license": "Other"
   },
   "ghost": {
-    "stars": 55972,
+    "stars": 55973,
     "forks": 12091,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T22:19:28Z",
+    "updatedAt": "2026-12-03T22:39:54Z",
     "license": "MIT License"
   },
   "giselle": {
@@ -2037,31 +2037,31 @@
     "license": "Apache License 2.0"
   },
   "glances": {
-    "stars": 34041,
-    "forks": 1850,
+    "stars": 34048,
+    "forks": 1851,
     "language": "Python",
-    "updatedAt": "2026-12-02T19:52:54Z",
+    "updatedAt": "2026-12-04T03:29:38Z",
     "license": "Other"
   },
   "gobii-platform": {
     "stars": 500,
-    "forks": 99,
+    "forks": 100,
     "language": "Python",
     "updatedAt": "2026-11-27T14:11:30Z",
     "license": "MIT License"
   },
   "gpt-researcher": {
-    "stars": 31042,
-    "forks": 4297,
+    "stars": 31051,
+    "forks": 4300,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:16:52Z",
+    "updatedAt": "2026-12-04T03:09:09Z",
     "license": "Apache License 2.0"
   },
   "grafana": {
-    "stars": 78425,
-    "forks": 15067,
+    "stars": 78456,
+    "forks": 15072,
     "language": "Go",
-    "updatedAt": "2026-12-02T23:27:15Z",
+    "updatedAt": "2026-12-04T04:00:29Z",
     "license": "GNU Affero General Public License v3.0"
   },
   "greywall": {
@@ -2072,115 +2072,115 @@
     "license": "Apache License 2.0"
   },
   "growthbook": {
-    "stars": 8680,
-    "forks": 928,
+    "stars": 8683,
+    "forks": 933,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T23:28:59Z",
+    "updatedAt": "2026-12-04T01:39:27Z",
     "license": "Other"
   },
   "h5i": {
-    "stars": 1044,
+    "stars": 1048,
     "forks": 84,
     "language": "Rust",
-    "updatedAt": "2026-12-02T19:32:00Z",
+    "updatedAt": "2026-12-03T20:35:55Z",
     "license": "Apache License 2.0"
   },
   "harness": {
-    "stars": 39014,
-    "forks": 3468,
+    "stars": 39024,
+    "forks": 3470,
     "language": "Go",
-    "updatedAt": "2026-12-03T01:33:59Z",
+    "updatedAt": "2026-12-04T02:29:54Z",
     "license": "Apache License 2.0"
   },
   "hcom": {
-    "stars": 686,
+    "stars": 688,
     "forks": 115,
     "language": "Rust",
-    "updatedAt": "2026-12-02T07:23:34Z",
+    "updatedAt": "2026-12-04T02:23:09Z",
     "license": "MIT License"
   },
   "hive": {
-    "stars": 11201,
+    "stars": 11203,
     "forks": 5629,
     "language": "Python",
-    "updatedAt": "2026-12-02T22:43:05Z",
+    "updatedAt": "2026-12-04T02:42:00Z",
     "license": "Apache License 2.0"
   },
   "homepage": {
-    "stars": 33921,
-    "forks": 2189,
+    "stars": 33937,
+    "forks": 2191,
     "language": "JavaScript",
-    "updatedAt": "2026-12-02T23:01:26Z",
+    "updatedAt": "2026-12-04T03:32:05Z",
     "license": "GNU General Public License v3.0"
   },
   "invisible_playwright": {
-    "stars": 2594,
+    "stars": 2599,
     "forks": 276,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:28:17Z",
+    "updatedAt": "2026-12-03T16:41:30Z",
     "license": "MIT License"
   },
   "jellyfin": {
-    "stars": 60004,
-    "forks": 5920,
+    "stars": 60037,
+    "forks": 5932,
     "language": "C#",
-    "updatedAt": "2026-12-03T01:49:24Z",
+    "updatedAt": "2026-12-04T03:56:04Z",
     "license": "GNU General Public License v2.0"
   },
   "joplin": {
-    "stars": 57457,
-    "forks": 6492,
+    "stars": 57467,
+    "forks": 6496,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:33:49Z",
+    "updatedAt": "2026-12-04T01:57:24Z",
     "license": "Other"
   },
   "keystatic": {
-    "stars": 2545,
+    "stars": 2548,
     "forks": 197,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T19:01:25Z",
+    "updatedAt": "2026-12-03T18:06:23Z",
     "license": "MIT License"
   },
   "khoj": {
-    "stars": 38329,
-    "forks": 2575,
+    "stars": 38339,
+    "forks": 2577,
     "language": "Python",
-    "updatedAt": "2026-12-02T22:45:12Z",
+    "updatedAt": "2026-12-04T03:33:26Z",
     "license": "GNU Affero General Public License v3.0"
   },
   "kotaemon": {
-    "stars": 25951,
-    "forks": 2173,
+    "stars": 25950,
+    "forks": 2174,
     "language": "Python",
-    "updatedAt": "2026-12-02T22:07:40Z",
+    "updatedAt": "2026-12-04T01:47:29Z",
     "license": "Apache License 2.0"
   },
   "librechat": {
-    "stars": 47768,
-    "forks": 9863,
+    "stars": 47812,
+    "forks": 9864,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T00:21:34Z",
+    "updatedAt": "2026-12-04T03:51:24Z",
     "license": "MIT License"
   },
   "linkwarden": {
-    "stars": 20600,
-    "forks": 907,
+    "stars": 20611,
+    "forks": 910,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T21:53:09Z",
+    "updatedAt": "2026-12-04T03:31:01Z",
     "license": "GNU Affero General Public License v3.0"
   },
   "lobe-chat": {
-    "stars": 86372,
-    "forks": 16389,
+    "stars": 86417,
+    "forks": 16396,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T00:37:33Z",
+    "updatedAt": "2026-12-04T03:47:23Z",
     "license": "Other"
   },
   "logseq": {
-    "stars": 45780,
-    "forks": 2889,
+    "stars": 45782,
+    "forks": 2892,
     "language": "Clojure",
-    "updatedAt": "2026-12-03T01:14:29Z",
+    "updatedAt": "2026-12-04T02:20:27Z",
     "license": "GNU Affero General Public License v3.0"
   },
   "loongflow": {
@@ -2191,45 +2191,45 @@
     "license": "Apache License 2.0"
   },
   "maestro": {
-    "stars": 4361,
+    "stars": 4360,
     "forks": 646,
     "language": "Python",
-    "updatedAt": "2026-12-02T17:21:26Z",
+    "updatedAt": "2026-12-04T00:32:58Z",
     "license": null
   },
   "medusa": {
-    "stars": 37591,
-    "forks": 5590,
+    "stars": 37618,
+    "forks": 5595,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:44:48Z",
+    "updatedAt": "2026-12-04T02:54:58Z",
     "license": "Other"
   },
   "meilisearch": {
-    "stars": 60093,
-    "forks": 2810,
+    "stars": 60104,
+    "forks": 2812,
     "language": "Rust",
-    "updatedAt": "2026-12-03T01:01:54Z",
+    "updatedAt": "2026-12-04T03:27:14Z",
     "license": "Other"
   },
   "memos": {
-    "stars": 64847,
-    "forks": 5027,
+    "stars": 64868,
+    "forks": 5032,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:50:19Z",
+    "updatedAt": "2026-12-04T04:00:08Z",
     "license": "MIT License"
   },
   "metabase": {
-    "stars": 50775,
-    "forks": 7095,
+    "stars": 50784,
+    "forks": 7097,
     "language": "Clojure",
-    "updatedAt": "2026-12-03T01:19:53Z",
+    "updatedAt": "2026-12-04T02:56:12Z",
     "license": "Other"
   },
   "metagpt": {
-    "stars": 71556,
+    "stars": 71570,
     "forks": 9144,
     "language": "Python",
-    "updatedAt": "2026-12-02T19:44:06Z",
+    "updatedAt": "2026-12-04T03:23:32Z",
     "license": "MIT License"
   },
   "microagents": {
@@ -2240,59 +2240,59 @@
     "license": "MIT License"
   },
   "open-code-review": {
-    "stars": 57908,
-    "forks": 4667,
+    "stars": 58094,
+    "forks": 4621,
     "language": "Go",
-    "updatedAt": "2026-12-03T01:51:34Z",
+    "updatedAt": "2026-12-04T03:50:26Z",
     "license": "Apache License 2.0"
   },
   "openbitfun": {
-    "stars": 4688,
+    "stars": 4686,
     "forks": 328,
     "language": "Rust",
-    "updatedAt": "2026-12-02T21:33:54Z",
+    "updatedAt": "2026-12-03T18:54:06Z",
     "license": "MIT License"
   },
   "opencode": {
-    "stars": 230696,
-    "forks": 31504,
+    "stars": 230915,
+    "forks": 31544,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:42:55Z",
+    "updatedAt": "2026-12-04T04:02:35Z",
     "license": "MIT License"
   },
   "orca-agent": {
-    "stars": 520,
+    "stars": 521,
     "forks": 9,
     "language": "Rust",
-    "updatedAt": "2026-11-29T03:38:29Z",
+    "updatedAt": "2026-12-03T16:50:45Z",
     "license": "MIT License"
   },
   "outline": {
-    "stars": 41454,
-    "forks": 3696,
+    "stars": 41469,
+    "forks": 3697,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:27:00Z",
+    "updatedAt": "2026-12-04T03:20:14Z",
     "license": "Other"
   },
   "paperless-ngx": {
-    "stars": 48889,
-    "forks": 3474,
+    "stars": 48915,
+    "forks": 3480,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:25:48Z",
+    "updatedAt": "2026-12-04T01:02:22Z",
     "license": "GNU General Public License v3.0"
   },
   "payload": {
-    "stars": 46108,
-    "forks": 4516,
+    "stars": 46127,
+    "forks": 4520,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:52:21Z",
+    "updatedAt": "2026-12-04T03:44:02Z",
     "license": "MIT License"
   },
   "posthog": {
-    "stars": 41323,
-    "forks": 3767,
+    "stars": 41356,
+    "forks": 3768,
     "language": "Python",
-    "updatedAt": "2026-12-03T00:50:04Z",
+    "updatedAt": "2026-12-04T02:26:22Z",
     "license": "Other"
   },
   "pycodeagi": {
@@ -2303,66 +2303,66 @@
     "license": null
   },
   "rowy": {
-    "stars": 6845,
+    "stars": 6843,
     "forks": 560,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T11:39:14Z",
+    "updatedAt": "2026-12-03T10:49:41Z",
     "license": "Other"
   },
   "second-brain-agent": {
-    "stars": 314,
+    "stars": 315,
     "forks": 32,
     "language": "Python",
-    "updatedAt": "2026-11-26T01:44:43Z",
+    "updatedAt": "2026-12-03T04:16:17Z",
     "license": "GNU General Public License v3.0"
   },
   "silverbullet": {
-    "stars": 6708,
-    "forks": 561,
+    "stars": 6713,
+    "forks": 565,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T23:02:59Z",
+    "updatedAt": "2026-12-04T01:35:07Z",
     "license": "MIT License"
   },
   "slicc": {
-    "stars": 37,
+    "stars": 38,
     "forks": 15,
     "language": "TypeScript",
-    "updatedAt": "2026-11-12T08:40:32Z",
+    "updatedAt": "2026-12-03T10:01:47Z",
     "license": "Apache License 2.0"
   },
   "stirling-pdf": {
-    "stars": 97942,
-    "forks": 9332,
+    "stars": 98054,
+    "forks": 9337,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:25:27Z",
+    "updatedAt": "2026-12-04T03:27:09Z",
     "license": "Other"
   },
   "strapi": {
-    "stars": 73643,
-    "forks": 9969,
+    "stars": 73654,
+    "forks": 9970,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T00:13:18Z",
+    "updatedAt": "2026-12-04T03:40:58Z",
     "license": "Other"
   },
   "supabase": {
-    "stars": 115785,
-    "forks": 15120,
+    "stars": 115834,
+    "forks": 15122,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:40:51Z",
+    "updatedAt": "2026-12-04T03:54:25Z",
     "license": "Apache License 2.0"
   },
   "superset": {
-    "stars": 75775,
-    "forks": 18668,
+    "stars": 75792,
+    "forks": 18679,
     "language": "Python",
-    "updatedAt": "2026-12-03T01:41:14Z",
+    "updatedAt": "2026-12-04T02:54:02Z",
     "license": "Apache License 2.0"
   },
   "surrealdb": {
-    "stars": 33390,
+    "stars": 33400,
     "forks": 1421,
     "language": "Rust",
-    "updatedAt": "2026-12-03T01:33:05Z",
+    "updatedAt": "2026-12-04T02:12:13Z",
     "license": "Other"
   },
   "thinkgpt": {
@@ -2373,38 +2373,38 @@
     "license": "Apache License 2.0"
   },
   "tinacms": {
-    "stars": 13900,
+    "stars": 13902,
     "forks": 773,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T23:21:40Z",
+    "updatedAt": "2026-12-03T22:50:13Z",
     "license": "Apache License 2.0"
   },
   "tldraw": {
-    "stars": 51706,
-    "forks": 3624,
+    "stars": 51719,
+    "forks": 3625,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:05:52Z",
+    "updatedAt": "2026-12-04T01:42:53Z",
     "license": "Other"
   },
   "tooljet": {
     "stars": 41349,
-    "forks": 5525,
+    "forks": 5526,
     "language": "HTML",
-    "updatedAt": "2026-12-03T01:02:17Z",
+    "updatedAt": "2026-12-03T20:01:15Z",
     "license": "GNU Affero General Public License v3.0"
   },
   "trilium": {
-    "stars": 39245,
-    "forks": 2664,
+    "stars": 39263,
+    "forks": 2662,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:14:20Z",
+    "updatedAt": "2026-12-04T02:55:14Z",
     "license": "GNU Affero General Public License v3.0"
   },
   "typesense": {
-    "stars": 27201,
-    "forks": 1039,
+    "stars": 27206,
+    "forks": 1040,
     "language": "C++",
-    "updatedAt": "2026-12-02T22:42:49Z",
+    "updatedAt": "2026-12-03T18:47:36Z",
     "license": "GNU General Public License v3.0"
   },
   "uagents": {
@@ -2415,24 +2415,24 @@
     "license": "Apache License 2.0"
   },
   "uptime-kuma": {
-    "stars": 95136,
-    "forks": 8904,
+    "stars": 95183,
+    "forks": 8906,
     "language": "JavaScript",
-    "updatedAt": "2026-12-03T01:37:35Z",
+    "updatedAt": "2026-12-04T03:42:39Z",
     "license": "MIT License"
   },
   "v2": {
-    "stars": 9998,
-    "forks": 986,
+    "stars": 10004,
+    "forks": 988,
     "language": "Go",
-    "updatedAt": "2026-12-02T19:30:24Z",
+    "updatedAt": "2026-12-03T17:57:13Z",
     "license": "Apache License 2.0"
   },
   "webcmd": {
-    "stars": 2798,
+    "stars": 2800,
     "forks": 1529,
     "language": "TypeScript",
-    "updatedAt": "2026-12-02T16:26:14Z",
+    "updatedAt": "2026-12-03T16:17:09Z",
     "license": "Apache License 2.0"
   },
   "aigo-framework-studio": {
@@ -2443,10 +2443,10 @@
     "license": "Apache License 2.0"
   },
   "rea": {
-    "stars": 487387,
-    "forks": 117965,
+    "stars": 488714,
+    "forks": 118164,
     "language": "TypeScript",
-    "updatedAt": "2026-12-03T01:53:00Z",
+    "updatedAt": "2026-12-04T04:01:31Z",
     "license": "MIT License"
   },
   "ycode": {
@@ -2462,5 +2462,12 @@
     "language": "TypeScript",
     "updatedAt": "2026-11-30T07:31:23Z",
     "license": "Apache License 2.0"
+  },
+  "plasticcard-nz": {
+    "stars": 0,
+    "forks": 0,
+    "language": "JavaScript",
+    "updatedAt": "2026-11-17T04:28:51Z",
+    "license": "MIT License"
   }
 }
