@@ -1,0 +1,19 @@
+{
+  "slug": "webgpu-storm-clouds",
+  "name": "WebGPU Storm Clouds",
+  "description": "A JavaScript library with TypeScript definitions for drawing moving clouds and lightning on a canvas with WebGPU. The demo includes a WGSL shader viewer and contains lightning flashes.",
+  "why": "We built this at Anriku for our homepage. The demo shows how much longer a frame can take when lightning strikes. Pause the scene to compare the timings, then open View WGSL to see how the bolt is drawn. The shader viewer works even without WebGPU.",
+  "website": "https://anriku-ventures.github.io/webgpu-storm-clouds/",
+  "github": "https://github.com/anriku-ventures/webgpu-storm-clouds",
+  "categories": [
+    "web"
+  ],
+  "tags": [
+    "webgpu",
+    "wgsl",
+    "typescript",
+    "animation",
+    "canvas"
+  ],
+  "featured": false
+}
